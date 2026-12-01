@@ -45,7 +45,7 @@ navigation:
 # Private visitor statistics. Nothing is shown on the website; you see the numbers
 # in the service's own dashboard. Fill in ONE of these after signing up (leave the other blank).
 analytics:
-  google_id:     # Google Analytics 4 measurement ID, e.g. G-XXXXXXXXXX
+  google_id: G-SYW3XXE14Q   # Google Analytics 4 measurement ID
   goatcounter:   # GoatCounter code, e.g. ziyisong (from ziyisong.goatcounter.com)
 
 markdown: kramdown
