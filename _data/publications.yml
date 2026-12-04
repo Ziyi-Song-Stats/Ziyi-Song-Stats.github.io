@@ -58,3 +58,10 @@ in_preparation:
   - title: "Repulsive Dependent Mixtures with Exponentially Tilted Weights for Comparative Immune Profiling"
     authors: "Ziyi Song et al."
     with: "M. Micaglio and P. Müller"
+
+dissertation:
+  - title: "Information-Informed Random Partition Models and Repulsive Mixture Approaches With Applications to Heterogeneous Biomedical Data"
+    authors: "Ziyi Song"
+    links:
+      - name: PDF
+        url: https://escholarship.org/content/qt8wv6t6tp/qt8wv6t6tp.pdf

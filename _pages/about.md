@@ -28,6 +28,7 @@ During my PhD, I worked on Bayesian methods, Bayesian nonparametrics, repulsive 
 
 ## Contact
 
-- **Primary:** [ziyisongstats@utexas.edu](mailto:ziyisongstats@utexas.edu)
-- **Secondary:** [ziyi.song@austin.utexas.edu](mailto:ziyi.song@austin.utexas.edu)
-- **Tertiary:** [ziyis9@uci.edu](mailto:ziyis9@uci.edu)
+- **Primary:** [ziyisongstats@gmail.com](mailto:ziyisongstats@gmail.com)
+- **Secondary:** [ziyisongstats@utexas.edu](mailto:ziyisongstats@utexas.edu)
+- **Tertiary:** [ziyi.song@austin.utexas.edu](mailto:ziyi.song@austin.utexas.edu)
+- **Quaternary:** [ziyis9@uci.edu](mailto:ziyis9@uci.edu)

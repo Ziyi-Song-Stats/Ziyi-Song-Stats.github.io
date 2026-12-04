@@ -20,3 +20,7 @@ See also my [Google Scholar]({{ site.author.scholar }}) page.
 ## Manuscripts in Preparation
 
 {% include pub-list.html pubs=site.data.publications.in_preparation %}
+
+## PhD Dissertation
+
+{% include pub-list.html pubs=site.data.publications.dissertation %}
