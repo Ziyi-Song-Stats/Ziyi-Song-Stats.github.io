@@ -18,11 +18,11 @@ journal:
         url: https://github.com/Ziyi-Song-Stats/HSP
 
 submitted:
-  - title: "Repulsive Mixture Model with Projection Determinantal Point Process"
+  - title: "Repulsive Priors via Mixtures of Projection Determinantal Point Processes"
     authors: "Ziyi Song, Federico Camerlenghi, Weining Shen, Michele Guindani, and Mario Beraha"
     venue: "Journal of the American Statistical Association (Theory & Methods)"
-    details: "invited resubmission"
-    note: "ASA Section on Bayesian Statistical Science Student Paper Award, 2026; ASA Section on Statistics in Imaging Student Paper Competition, Runner-up, 2026; IMS Hannan Graduate Student Travel Award, 2025"
+    details: "invited resubmission, under review"
+    note: "A previous version received the ASA Section on Bayesian Statistical Science Student Paper Award (2026), Runner-up in the ASA Section on Statistics in Imaging Student Paper Competition (2026), and the IMS Hannan Graduate Student Travel Award (2025)"
     favorite: true
     links:
       - name: arXiv
